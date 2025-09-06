@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "Arquitectura Sistema - Usos",
+    "_postman_id": "c1e9b4a1-0000-0000-0000-000000000000",
+    "description": "Colección para probar endpoints de usos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Detalle entre fechas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/usos/detalle?ini=2025-02-01T00:00:00Z&fin=2025-02-28T23:59:59Z",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usos",
+            "detalle"
+          ],
+          "query": [
+            {
+              "key": "ini",
+              "value": "2025-02-01T00:00:00Z"
+            },
+            {
+              "key": "fin",
+              "value": "2025-02-28T23:59:59Z"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
